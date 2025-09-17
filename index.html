@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>打地鼠｜Whack‑a‑Mole (Vibe Coding Edition)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>🐹 打地鼠｜Whack‑a‑Mole</h1>
+        <div class="hud">
+          <div class="hud-item">分數 <span id="score">0</span></div>
+          <div class="hud-item">倒數 <span id="time">30</span>s</div>
+          <label class="hud-item">難度
+            <select id="difficulty" aria-label="選擇難度">
+              <option value="easy">簡單</option>
+              <option value="normal" selected>普通</option>
+              <option value="hard">困難</option>
+            </select>
+          </label>
+          <button id="startBtn" class="primary">開始</button>
+        </div>
+      </header>
+
+      <section class="board" aria-label="打地鼠遊戲區域">
+        <!-- 9 個洞，以 button 呈現可鍵盤操作 -->
+        <button class="hole" data-index="0" aria-label="洞 1" aria-live="polite"></button>
+        <button class="hole" data-index="1" aria-label="洞 2" aria-live="polite"></button>
+        <button class="hole" data-index="2" aria-label="洞 3" aria-live="polite"></button>
+        <button class="hole" data-index="3" aria-label="洞 4" aria-live="polite"></button>
+        <button class="hole" data-index="4" aria-label="洞 5" aria-live="polite"></button>
+        <button class="hole" data-index="5" aria-label="洞 6" aria-live="polite"></button>
+        <button class="hole" data-index="6" aria-label="洞 7" aria-live="polite"></button>
+        <button class="hole" data-index="7" aria-label="洞 8" aria-live="polite"></button>
+        <button class="hole" data-index="8" aria-label="洞 9" aria-live="polite"></button>
+      </section>
+
+      <footer class="help">
+        <p>玩法：按「開始」後，在倒數結束前點擊出現的 🐹 來得分。支援鍵盤：當地鼠出現時按 <kbd>Space</kbd> 或 <kbd>Enter</kbd> 也能打。</p>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
